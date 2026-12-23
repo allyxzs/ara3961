@@ -1,0 +1,33 @@
+{
+ "n": 3961,
+ "name": "Extra Income Scenarios",
+ "function": "local scenario simulator for side income with side-by-side comparison and charts",
+ "palette": "#fde68a",
+ "layout": "pilltop",
+ "port": 39610,
+ "defaults": [
+  1000.0,
+  800.0,
+  8.0,
+  1.0
+ ],
+ "result": [
+  11042.94,
+  10600.0,
+  442.94,
+  12.0
+ ],
+ "inputs": [
+  "Starting amount",
+  "Monthly contribution",
+  "Assumed annual rate (%)",
+  "Years in the scenario"
+ ],
+ "outputs": [
+  "Final amount in the scenario",
+  "Total contributed by you",
+  "Growth from the assumed rate",
+  "Months simulated"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"60\" r=\"42\" fill=\"none\" stroke=\"#fde68a\" stroke-width=\"9\"/><circle cx=\"60\" cy=\"60\" r=\"24\" fill=\"none\" stroke=\"#fde68a\" stroke-width=\"6\" opacity=\".7\"/><circle cx=\"60\" cy=\"60\" r=\"10\" fill=\"#fde68a\"/></svg>"
+}
